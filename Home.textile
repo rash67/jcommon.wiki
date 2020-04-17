@@ -1,6 +1,6 @@
 Welcome to the Jcommon Wiki!
 
-As the lead developer on this project at Facebook, I've taken it over after leaving. It will be abandoned by Facebook.
+As the lead developer on this project at Facebook, I've taken it over after leaving. I have been the main driver of work since 2012, and plan to revamp and make the contributions relevant based on major changes in Guava and Java.
 
 It need some major overhaul based on additions to Guava over the years (it was Google Collections when this was build, with the compute map lacking functions we needed) as well as the new foreign memory interface (an off-heap memory manager was being built).
 
